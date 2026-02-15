@@ -1,0 +1,12 @@
+[package]
+name = "agentd"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+protocol = { path = "../../crates/protocol" }
+kernel = { path = "../../crates/kernel" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "time", "sync"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+anyhow = "1.0"
